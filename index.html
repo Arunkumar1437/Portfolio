@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arunkumar S | Full Stack Software Engineer</title>
+<meta name="description" content="Arunkumar S, Full Stack Software Engineer in Chennai. Angular, Java / Spring Boot and PostgreSQL for ERP and freight-forwarding software.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237c5cff'/%3E%3Ctext x='16' y='22' font-size='16' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3EAS%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#0b0820;--panel:rgba(255,255,255,.05);--line:rgba(255,255,255,.11);--ink:#f3f1ff;--muted:#b4aed6;--violet:#8b6cff;--pink:#ff5ca8;--amber:#ffbe3d;--teal:#2ee6c5}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+.grad{background:linear-gradient(90deg,var(--violet),var(--pink),var(--amber));-webkit-background-clip:text;background-clip:text;color:transparent}
+
+.orb{position:fixed;border-radius:50%;filter:blur(90px);opacity:.38;z-index:-1;animation:float 16s ease-in-out infinite alternate}
+.o1{width:460px;height:460px;background:#5b3df5;top:-120px;left:-100px}
+.o2{width:380px;height:380px;background:#e63e8c;top:30%;right:-130px;animation-delay:-6s}
+.o3{width:340px;height:340px;background:#0fa89a;bottom:-120px;left:20%;animation-delay:-11s}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:20;background:linear-gradient(90deg,var(--violet),var(--pink),var(--amber))}
+
+nav{position:sticky;top:12px;z-index:10;margin-top:12px}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 12px 10px 16px;border-radius:999px;background:rgba(18,13,48,.78);border:1px solid var(--line);backdrop-filter:blur(14px)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;white-space:nowrap;text-decoration:none}
+.logo i{font-style:normal;display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--violet),var(--pink));font-size:.9rem}
+nav ul{display:flex;gap:4px;list-style:none;overflow-x:auto;scrollbar-width:none}
+nav ul a{display:block;padding:6px 13px;border-radius:999px;text-decoration:none;font-size:.92rem;font-weight:600;color:var(--muted);white-space:nowrap}
+nav ul a:hover,nav ul a.on{background:rgba(139,108,255,.25);color:#fff}
+
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding:80px 0 40px}
+.badge{display:inline-flex;align-items:center;gap:9px;padding:6px 15px;border-radius:999px;background:var(--panel);border:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+.badge::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 0 rgba(46,230,197,.6);animation:pulse 2s infinite}
+h1{font-size:clamp(2.8rem,7.5vw,5rem);line-height:1.02;letter-spacing:-.03em;margin:20px 0 12px}
+.role-line{font-size:clamp(1.15rem,2.6vw,1.6rem);font-weight:700;min-height:1.65em}
+.caret{display:inline-block;width:3px;height:1.1em;background:var(--amber);vertical-align:text-bottom;margin-left:3px;animation:blink 1s steps(1) infinite}
+.lead{color:var(--muted);font-size:1.08rem;max-width:540px;margin-top:14px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:1px solid var(--line);background:var(--panel);transition:transform .2s,box-shadow .2s,border-color .2s}
+.btn:hover{transform:translateY(-3px);border-color:var(--violet)}
+.btn.solid{border-color:transparent;background:linear-gradient(120deg,var(--violet),var(--pink));box-shadow:0 10px 30px rgba(230,62,140,.35)}
+.btn svg{width:18px;height:18px;fill:currentColor}
+
+.code{border-radius:20px;background:#120d30;border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.45),0 0 60px rgba(139,108,255,.18);transform:rotate(2deg);transition:transform .4s}
+.code:hover{transform:rotate(0)}
+.code .bar{display:flex;gap:7px;align-items:center;padding:13px 16px;border-bottom:1px solid var(--line);color:var(--muted);font-size:.8rem}
+.code .bar b{width:11px;height:11px;border-radius:50%;background:var(--c)}
+.code .bar span{margin-left:8px}
+pre{padding:20px;font:500 .86rem/1.85 Consolas,"Cascadia Code",monospace;white-space:pre-wrap;color:#dcd8fa}
+.k{color:var(--pink)}.s{color:var(--teal)}.a{color:var(--amber)}.t{color:var(--violet)}
+
+.marquee{overflow:hidden;border-block:1px solid var(--line);background:var(--panel);padding:14px 0;margin-top:40px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.track{display:flex;width:max-content;animation:scroll 28s linear infinite}
+.track span{padding:0 28px;font-weight:700;color:var(--muted);white-space:nowrap}
+.track span::before{content:"✦";color:var(--pink);margin-right:56px;position:relative;left:28px}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+.stat,.card,.job{background:var(--panel);border:1px solid var(--line);border-radius:20px}
+.stat{padding:24px;text-align:center}
+.stat b{display:block;font-size:2.7rem;line-height:1.15;color:var(--c)}
+.stat span{color:var(--muted);font-size:.9rem}
+
+section{padding-top:100px}
+.eyebrow{font-weight:700;font-size:.95rem;color:var(--pink)}
+section h2{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.2;letter-spacing:-.02em;margin-bottom:30px}
+.about{font-size:clamp(1.15rem,2.2vw,1.45rem);color:var(--muted);max-width:820px}
+.about strong{color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.card{position:relative;overflow:hidden;padding:26px;transition:transform .25s,border-color .25s}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(320px circle at var(--x,50%) var(--y,-40%),color-mix(in srgb,var(--c) 22%,transparent),transparent 70%);pointer-events:none}
+.card:hover{transform:translateY(-6px);border-color:var(--c)}
+.icon{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;margin-bottom:16px;background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--c)}
+.icon svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:1.15rem;margin-bottom:12px}
+.card p{color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+.tags li{padding:6px 13px;border-radius:999px;font-size:.88rem;font-weight:600;background:color-mix(in srgb,var(--c) 14%,transparent);border:1px solid color-mix(in srgb,var(--c) 38%,transparent)}
+
+.timeline{position:relative;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:8px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--violet),var(--pink),var(--teal))}
+.job{position:relative;padding:28px;margin-bottom:20px}
+.job::before{content:"";position:absolute;left:-33px;top:32px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:4px solid var(--c)}
+.job .when{display:inline-block;font-size:.85rem;font-weight:700;color:var(--c)}
+.job h3{font-size:1.3rem}
+.job .where{color:var(--muted);margin-bottom:12px}
+.job ul{padding-left:19px}
+.job li{margin-bottom:7px}
+.job li::marker{color:var(--c)}
+.job p:last-child{color:var(--muted)}
+
+.cta{margin-top:110px;padding:64px 24px;text-align:center;border-radius:28px;background:linear-gradient(125deg,#4527d9,#7b2fd6 45%,#c92a7b);box-shadow:0 30px 80px rgba(123,47,214,.35)}
+.cta h2{margin-bottom:8px}
+.cta .actions{justify-content:center}
+.cta .btn{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.5)}
+.cta .btn.solid{background:#fff;color:#3b21c9;box-shadow:none}
+footer{text-align:center;color:var(--muted);font-size:.9rem;padding:36px 0}
+
+/* Content is hidden for the reveal only when the script has run */
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
+.js .reveal.in{opacity:1;transform:none}
+
+@keyframes float{to{transform:translate(70px,50px) scale(1.15)}}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(46,230,197,0)}100%{box-shadow:0 0 0 0 rgba(46,230,197,0)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes scroll{to{transform:translateX(-50%)}}
+@media (max-width:820px){
+  .hero{grid-template-columns:minmax(0,1fr);padding-top:52px}
+  .code{transform:none}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .logo span{display:none}
+}
+@media (prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media print{nav,.actions,.orb,.marquee,#progress{display:none}.js .reveal{opacity:1;transform:none}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Arunkumar S, back to top"><i>AS</i><span>Arunkumar S</span></a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="top">
+<div class="wrap hero">
+  <div>
+    <span class="badge">Chennai, Tamil Nadu</span>
+    <h1>Hi, I'm<br><span class="grad">Arunkumar S</span></h1>
+    <p class="role-line"><span id="typed">Full Stack Software Engineer</span><span class="caret" aria-hidden="true"></span></p>
+    <p class="lead">I build enterprise web applications for ERP and freight forwarding, owning features from the database and REST APIs through to the screen.</p>
+    <div class="actions">
+      <a class="btn solid" href="#contact">Get in touch →</a>
+      <a class="btn" href="https://github.com/Arunkumar1437" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 00-2.5 15.6c.4.1.5-.2.5-.4v-1.4c-2.2.5-2.7-1-2.7-1-.4-.9-.9-1.2-.9-1.2-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.300 1.9.900 2.3.7.1-.5.3-.9.5-1.100-1.8-.2-3.600-.9-3.600-4 0-.9.3-1.600.8-2.100-.1-.2-.4-1 .1-2.100 0 0 .7-.2 2.200.8a7.600 7.600 0 014 0c1.500-1 2.200-.8 2.200-.8.4 1.100.2 1.900.1 2.100.5.6.8 1.300.8 2.100 0 3.100-1.900 3.700-3.600 3.900.3.300.5.700.5 1.500v2.200c0 .2.1.5.6.4A8 8 0 008 0z"/></svg>GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/arun-kumar-s-86a271248" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M0 1.150C0 .5.5 0 1.200 0h13.600C15.500 0 16 .5 16 1.150v13.700c0 .650-.5 1.150-1.200 1.150H1.200C.5 16 0 15.500 0 14.850zM4.900 13.400V6.200H2.500v7.200zM3.700 5.200a1.250 1.250 0 100-2.500 1.250 1.250 0 000 2.500zm4.900 8.200v-4c0-.2 0-.4.1-.6.2-.4.6-.9 1.300-.9.900 0 1.200.7 1.200 1.700v3.800h2.400V9.250c0-2.200-1.200-3.250-2.750-3.250a2.350 2.350 0 00-2.150 1.200V6.200H6.300c0 .7 0 7.200 0 7.200z"/></svg>LinkedIn</a>
+    </div>
+  </div>
+  <div class="code" aria-hidden="true">
+    <div class="bar"><b style="--c:#ff5f57"></b><b style="--c:#febc2e"></b><b style="--c:#28c840"></b><span>Developer.java</span></div>
+<pre><span class="a">@RestController</span>
+<span class="k">public class</span> <span class="t">Developer</span> {
+
+  String name  = <span class="s">"Arunkumar S"</span>;
+  String role  = <span class="s">"Full Stack Engineer"</span>;
+  String[] stack = {
+      <span class="s">"Angular"</span>, <span class="s">"Spring Boot"</span>,
+      <span class="s">"PostgreSQL"</span>
+  };
+
+  <span class="a">@GetMapping</span>(<span class="s">"/focus"</span>)
+  <span class="k">public</span> String focus() {
+    <span class="k">return</span> <span class="s">"ERP &amp; logistics software"</span>;
+  }
+}</pre>
+  </div>
+</div>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track" id="track"><span>Angular</span><span>Java</span><span>Spring Boot</span><span>PostgreSQL</span><span>TypeScript</span><span>REST APIs</span><span>Microservices</span><span>Bootstrap</span><span>Git</span></div>
+</div>
+
+<div class="wrap stats">
+  <div class="stat reveal" style="--c:var(--violet)"><b><span data-count="3">3</span>+</b><span>years of experience</span></div>
+  <div class="stat reveal" style="--c:var(--pink)"><b><span data-count="150">150</span>+</b><span>tickets delivered</span></div>
+  <div class="stat reveal" style="--c:var(--amber)"><b><span data-count="8">8</span></b><span>client companies use the product</span></div>
+  <div class="stat reveal" style="--c:var(--teal)"><b>2–5s</b><span>load times after optimization</span></div>
+</div>
+
+<section id="about">
+  <div class="wrap reveal">
+    <p class="eyebrow">About me</p>
+    <h2>Features, <span class="grad">end to end</span></h2>
+    <p class="about">I am a full stack software engineer with an <strong>MCA</strong> and a <strong>B.Sc. in Mathematics</strong>. I work in an Agile team on ERP and logistics software, taking a feature from requirement to release: <strong>database logic, Java services and the user interface</strong>.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <p class="eyebrow">Skills</p>
+    <h2>My <span class="grad">toolbox</span></h2>
+    <div class="grid">
+      <div class="card reveal" style="--c:var(--violet)"><div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg></div><h3>Frontend</h3><ul class="tags"><li>Angular (2+)</li><li>AngularJS</li><li>TypeScript</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li><li>Bootstrap</li></ul></div>
+      <div class="card reveal" style="--c:var(--pink)"><div class="icon"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div><h3>Backend</h3><ul class="tags"><li>Java</li><li>Spring Boot</li><li>Microservices</li><li>REST APIs</li></ul></div>
+      <div class="card reveal" style="--c:var(--teal)"><div class="icon"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.700 3.600 3 8 3s8-1.300 8-3V5M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/></svg></div><h3>Database</h3><ul class="tags"><li>PostgreSQL</li><li>SQL</li></ul></div>
+      <div class="card reveal" style="--c:var(--amber)"><div class="icon"><svg viewBox="0 0 24 24"><path d="M14.500 6a4 4 0 005 5l-9 9a2.800 2.800 0 01-4-4l9-9zM14.500 6a4 4 0 015-2l-3 3 1 3"/></svg></div><h3>Tools and practices</h3><ul class="tags"><li>Git</li><li>Postman</li><li>Agile / Scrum</li><li>Code reviews</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <p class="eyebrow">Work</p>
+    <h2>What I <span class="grad">build</span></h2>
+    <div class="grid">
+      <div class="card reveal" style="--c:var(--violet)"><div class="icon"><svg viewBox="0 0 24 24"><path d="M3 17l2 3h14l2-6-9-3-9 3 2 3M6 12V7h12v5M10 7V4h4v3"/></svg></div><h3>Shipment booking and quotations</h3><p>Screens and services for freight-forwarding teams to quote and book shipments.</p></div>
+      <div class="card reveal" style="--c:var(--pink)"><div class="icon"><svg viewBox="0 0 24 24"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2zM9 7h6M9 11h6M9 15h4"/></svg></div><h3>Invoicing and job costing</h3><p>Features that bill customers and track the cost of each job.</p></div>
+      <div class="card reveal" style="--c:var(--teal)"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Inventory and reports</h3><p>Inventory modules and faster report screens for day-to-day operations.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="journey">
+  <div class="wrap">
+    <p class="eyebrow">Journey</p>
+    <h2>Experience and <span class="grad">education</span></h2>
+    <div class="timeline">
+      <article class="job reveal" style="--c:var(--violet)">
+        <span class="when">Sep 2023 – Present</span>
+        <h3>Junior Software Engineer</h3>
+        <p class="where">Paragon Dynamics Info System, Chennai</p>
+        <ul>
+          <li>Build and maintain ERP and freight-forwarding modules used by 8 client companies.</li>
+          <li>Develop REST APIs and microservices in Java / Spring Boot, connecting Angular screens to PostgreSQL.</li>
+          <li>Optimized report screens and application-wide performance, bringing load times down to 2–5 seconds.</li>
+          <li>Delivered 150+ tickets with senior developers, QA and business teams in Agile sprints.</li>
+          <li>Refactor features to meet changing client requirements and improve usability.</li>
+          <li>Take part in peer code reviews and write clean, documented, maintainable code.</li>
+        </ul>
+      </article>
+      <article class="job reveal" style="--c:var(--pink)">
+        <span class="when">2021 – 2023</span>
+        <h3>Master of Computer Applications</h3>
+        <p class="where">NMC College of Arts and Science, Trichy</p>
+        <p>Software engineering, databases, data structures, algorithms and system architecture. Academic projects in PHP and MySQL.</p>
+      </article>
+      <article class="job reveal" style="--c:var(--teal)">
+        <span class="when">2018 – 2021</span>
+        <h3>B.Sc. Mathematics</h3>
+        <p class="where">NMC College of Arts and Science, Trichy</p>
+        <p>Algebra, calculus, probability and discrete mathematics.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap cta reveal">
+    <h2>Let's build something</h2>
+    <p>Open a conversation about full stack work with Angular and Spring Boot.</p>
+    <div class="actions">
+      <a class="btn solid" href="mailto:arunkumararun1437@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/arun-kumar-s-86a271248" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/Arunkumar1437" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p style="margin-top:18px;overflow-wrap:anywhere">arunkumararun1437@gmail.com</p>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 Arunkumar S</footer>
+
+<script>
+(function(){
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var track = document.getElementById('track');
+  track.innerHTML += track.innerHTML; // second copy makes the loop seamless
+
+  var bar = document.getElementById('progress');
+  var links = document.querySelectorAll('nav ul a');
+  function onScroll(){
+    var max = document.documentElement.scrollHeight - innerHeight;
+    bar.style.width = (max > 0 ? scrollY / max * 100 : 0) + '%';
+    links.forEach(function(a){
+      var r = document.querySelector(a.getAttribute('href')).getBoundingClientRect();
+      a.classList.toggle('on', r.top < innerHeight * .4 && r.bottom > innerHeight * .4);
+    });
+  }
+  addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  document.querySelectorAll('.card').forEach(function(c){
+    c.addEventListener('pointermove', function(e){
+      var r = c.getBoundingClientRect();
+      c.style.setProperty('--x', e.clientX - r.left + 'px');
+      c.style.setProperty('--y', e.clientY - r.top + 'px');
+    });
+  });
+
+  if (still || !('IntersectionObserver' in window)) return;
+
+  function count(el){
+    var end = +el.dataset.count, start = null;
+    requestAnimationFrame(function step(t){
+      if (start === null) start = t;
+      var p = Math.min((t - start) / 1200, 1);
+      el.textContent = Math.round(end * p);
+      if (p < 1) requestAnimationFrame(step);
+    });
+  }
+  document.documentElement.classList.add('js');
+  var seen = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if (!en.isIntersecting) return;
+      en.target.classList.add('in');
+      var n = en.target.querySelector('[data-count]');
+      if (n) count(n);
+      seen.unobserve(en.target);
+    });
+  }, {threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){ seen.observe(el); });
+
+  var roles = ['Full Stack Software Engineer','Angular Developer','Java / Spring Boot Developer','PostgreSQL Problem Solver'];
+  var typed = document.getElementById('typed'), i = 0, n = roles[0].length, back = true;
+  function type(){
+    n += back ? -1 : 1;
+    typed.textContent = roles[i].slice(0, n);
+    var wait = back ? 35 : 70;
+    if (back && n === 0){ back = false; i = (i + 1) % roles.length; }
+    else if (!back && n === roles[i].length){ back = true; wait = 1800; }
+    setTimeout(type, wait);
+  }
+  setTimeout(type, 1800);
+})();
+</script>
+</body>
+</html>
